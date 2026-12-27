@@ -13,3 +13,17 @@ export function findAll() {
 export function findById(id) {
   return plants.find((plant) => plant.id === id);
 }
+
+export function create(data) {
+  const plant = {
+    id: nextId,
+    name: data.name,
+    location: data.location,
+    waterEveryDays: data.waterEveryDays,
+    needsSun: data.needsSun || false
+  };
+
+  nextId++;
+  plants.push(plant);
+  return plant;
+}
