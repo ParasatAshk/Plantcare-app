@@ -58,3 +58,40 @@ export function getPlant(req, res) {
 
   return res.status(200).json(plant);
 }
+
+export function createPlant(req, res) {
+  const error = validatePlant(req.body);
+
+  if (error) {
+    return res.status(400).json({ message: error });
+  }
+
+  const plant = create(req.body);
+  return res.status(201).json(plant);
+}
+
+export function updatePlant(req, res) {
+  const error = validatePlant(req.body);
+
+  if (error) {
+    return res.status(400).json({ message: error });
+  }
+
+  const plant = update(req.id, req.body);
+
+  if (!plant) {
+    return res.status(404).json({ message: "Plant not found" });
+  }
+
+  return res.status(200).json(plant);
+}
+
+export function deletePlant(req, res) {
+  const removed = remove(req.id);
+
+  if (!removed) {
+    return res.status(404).json({ message: "Plant not found" });
+  }
+
+  return res.status(204).end();
+}
