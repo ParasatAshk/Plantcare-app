@@ -1,0 +1,15 @@
+const plants = [
+  { id: 1, name: "Monstera", location: "living room", waterEveryDays: 7, needsSun: true },
+  { id: 2, name: "Basil", location: "kitchen", waterEveryDays: 2, needsSun: true },
+  { id: 3, name: "Snake plant", location: "bedroom", waterEveryDays: 14, needsSun: false }
+];
+
+let nextId = 4;
+
+export function findAll() {
+  return plants;
+}
+
+export function findById(id) {
+  return plants.find((plant) => plant.id === id);
+}
