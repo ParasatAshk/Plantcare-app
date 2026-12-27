@@ -27,3 +27,17 @@ export function create(data) {
   plants.push(plant);
   return plant;
 }
+
+export function update(id, data) {
+  const plant = findById(id);
+
+  if (!plant) {
+    return undefined;
+  }
+
+  plant.name = data.name;
+  plant.location = data.location;
+  plant.waterEveryDays = data.waterEveryDays;
+  plant.needsSun = data.needsSun || false;
+  return plant;
+}
