@@ -41,3 +41,14 @@ export function update(id, data) {
   plant.needsSun = data.needsSun || false;
   return plant;
 }
+
+export function remove(id) {
+  const index = plants.findIndex((plant) => plant.id === id);
+
+  if (index === -1) {
+    return false;
+  }
+
+  plants.splice(index, 1);
+  return true;
+}
