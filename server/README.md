@@ -9,7 +9,7 @@ PlantCare is a small web app that keeps a list of your plants and tells you how 
 | Ashkarbekova Parasat (team lead) | [ParasatAshk](https://github.com/ParasatAshk) |
 | Amerkhanova Aruzhan | [xelllion](https://github.com/xelllion) |
 | Imangali Kabiyev | [CludeIK](https://github.com/CludeIK) |
-| Aizharykova Sulukhan | [suluumate](https://github.com/suluumate) |
+| Aizharykova Sulukhan | [sulumate](https://github.com/sulumate) |
 
 ## How to run
 
